@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+</head>
+<body>
+    
+    <header>
+        <h1>Contact Me</h1>
+        <p>Feel free to reach out to me using the form below!</p>
+    </header>
+
+    <main>
+        <section>
+            <form action="./success.html" method="POST">
+
+                <div>
+                    <label for="userName">Name:</label>
+                    <input type="text" id="userName" name="userName" placeholder="Your Name" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="userEmail">Email:</label>
+                    <input type="email" id="userEmail" name="userEmail" placeholder="Your Email" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="msgSubject">Message Subject:</label>
+                    <input type="text" id="msgSubject" name="msgSubject" placeholder="Subject" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="userMessage">Message:</label>
+                    <textarea id="userMessage" name="userMessage" rows="5" maxlength="300" cols="40" minlength="10" placeholder="Your Message" required></textarea>
+                </div>
+                <br>
+
+                <button type="submit">Send Message</button>
+                <button type="reset">Clear Form</button>
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <h2>Directed Contact Info</h2>
+        <p>Prefeer to reach out directely?</p>
+        <ul>
+            <li>Email: <a href="mailto:benjamindavid500@gmail.com">benjamindavid500@gmail.com</a></li>
+            <li>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></li>
+        </ul>
+        
+        <hr>
+
+        <p>&copy; 2024 Benjamin David. All rights reserved.</p>
+
+    </footer>
+</body>
+</html>
